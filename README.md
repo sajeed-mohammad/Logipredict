@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LogiPredict — Logistics Delivery Intelligence & Delay Prediction
 
 A portfolio-focused data science application that explores logistics delivery performance, estimates shipment delay probability, monitors historical risk, and translates risk signals into practical operational recommendations.
@@ -124,3 +125,6 @@ python -m pytest -q
 ## Responsible presentation
 
 When presenting this project in interviews or on a resume, describe it as a **synthetic-data portfolio prototype**. Be transparent about the dataset, validation design, and limitations. Do not claim production deployment or real-world business impact.
+=======
+# Logipredict
+>>>>>>> 9df709b9a176341c0dd340986a284383d2ae7a15
