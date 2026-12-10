@@ -2,7 +2,7 @@
 
 An interactive **Data Science and Machine Learning application** that analyzes logistics delivery performance, predicts shipment delays, monitors delivery risk, and provides actionable operational recommendations through an interactive Streamlit dashboard.
 
-\<p align="center">   \<a href="[https://logipredict-elu7khq6vcckpo7smrinde.streamlit.app/](https://logipredict-elu7khq6vcckpo7smrinde.streamlit.app/)">\<strong>🚀 Live Demo\</strong>\</a> •   \<a href="[https://github.com/sajeed-mohammad/Logipredict](https://github.com/sajeed-mohammad/Logipredict)">\<strong>GitHub Repository\</strong>\</a> \</p>
+"[https://logipredict-elu7khq6vcckpo7smrinde.streamlit.app/](https://logipredict-elu7khq6vcckpo7smrinde.streamlit.app/)"
 
 ---
 
