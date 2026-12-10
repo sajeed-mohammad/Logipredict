@@ -122,9 +122,4 @@ python -m pytest -q
 4. The recommendations are rule-based operational prompts, not causal explanations or route-optimization outputs.
 5. Before real deployment, validate on time-separated and geographically representative real data, assess calibration and subgroup performance, review privacy/security, and monitor model drift.
 
-## Responsible presentation
 
-When presenting this project in interviews or on a resume, describe it as a **synthetic-data portfolio prototype**. Be transparent about the dataset, validation design, and limitations. Do not claim production deployment or real-world business impact.
-=======
-# Logipredict
->>>>>>> 9df709b9a176341c0dd340986a284383d2ae7a15
